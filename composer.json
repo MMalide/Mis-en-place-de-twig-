@@ -1,0 +1,20 @@
+{
+    "name": "moham/twig_template",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Moham\\TwigTemplate\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Momo2011",
+            "email": "ccode2011@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "twig/twig": "^3.22",
+        "espero-soft/faker": "dev-master"
+    }
+}
